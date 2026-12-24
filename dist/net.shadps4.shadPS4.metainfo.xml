@@ -54,6 +54,12 @@
         <category translate="no">Game</category>
     </categories>
     <releases>
+        <release version="0.22.0" date="2026-12-24">
+            <url>https://github.com/shadps4-emu/shadPS4/releases/tag/v.0.22.0</url>
+        </release>
+        <release version="0.21.0" date="2026-10-30">
+            <url>https://github.com/shadps4-emu/shadPS4/releases/tag/v.0.21.0</url>
+        </release>
         <release version="0.20.0" date="2026-10-14">
             <url>https://github.com/shadps4-emu/shadPS4/releases/tag/v.0.20.0</url>
         </release>
