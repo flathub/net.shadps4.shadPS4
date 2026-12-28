@@ -52,8 +52,8 @@ modules:
       # don't include submodules, which shadps4 depends on (in the externals directory)
       - type: git
         url: https://github.com/shadps4-emu/shadps4-qtlauncher.git
-        tag: shadPS4QtLauncher-2026-12-12-588d2e34faa7f33b72233a16ab94fb0ee8dae40c
-        commit: 77f474e451028bb06db0e8e27f8a570e2ee58b4c
+        tag: shadPS4QtLauncher-2026-12-26-3bf20a1c80e8d8aa582479c2c0318ffc4abe5c91
+        commit: 3bf20a1c80e8d8aa582479c2c0318ffc4abe5c91
         x-checker-data:
           type: json
           url: https://api.github.com/repos/shadps4-emu/shadps4-qtlauncher/releases
